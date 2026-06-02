@@ -1,0 +1,201 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37206.5
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlipkartClone.Web", "FlipkartClone.Web\FlipkartClone.Web.csproj", "{0BCFDE2C-E95E-4CEA-AA20-BB7BC09A690F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlipkartClone.Models", "FlipkartClone.Models\FlipkartClone.Models.csproj", "{1B8CB3B1-4123-4C67-8822-D0333EAEF49D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlipkartClone.DAL", "FlipkartClone.DAL\FlipkartClone.DAL.csproj", "{2AD55A40-1590-4622-8EE0-8A94ECE1D722}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlipkartClone.BLL", "FlipkartClone.BLL\FlipkartClone.BLL.csproj", "{05F26F61-D10C-431C-B5C2-ED7FF91D028B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlipkartClone.Common", "FlipkartClone.Common\FlipkartClone.Common.csproj", "{D9FA06B2-B0B6-4A1E-9D4F-C3806CFB265F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{AF0B1E91-31B7-4419-BFE5-7C5CCB143725}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tables", "Tables", "{1021E6F2-8B25-4A46-886D-450099FE48AA}"
+	ProjectSection(SolutionItems) = preProject
+		000_Create_Database.sql = 000_Create_Database.sql
+		001_Create_Roles_Table.sql = 001_Create_Roles_Table.sql
+		002_Create_Users_Table.sql = 002_Create_Users_Table.sql
+		003_Create_UserRoles_Table.sql = 003_Create_UserRoles_Table.sql
+		004_Create_UserAddresses_Table.sql = 004_Create_UserAddresses_Table.sql
+		005_Create_Categories_Table.sql = 005_Create_Categories_Table.sql
+		006_Create_Brands_Table.sql = 006_Create_Brands_Table.sql
+		007_Create_Products_Table.sql = 007_Create_Products_Table.sql
+		008_Create_ProductImages_Table.sql = 008_Create_ProductImages_Table.sql
+		009_Create_ProductVariants_Table.sql = 009_Create_ProductVariants_Table.sql
+		010_Create_ProductSpecifications_Table.sql = 010_Create_ProductSpecifications_Table.sql
+		011_Create_Wishlist_Table.sql = 011_Create_Wishlist_Table.sql
+		012_Create_Carts_Table.sql = 012_Create_Carts_Table.sql
+		013_Create_CartItems_Table.sql = 013_Create_CartItems_Table.sql
+		014_Create_Coupons_Table.sql = 014_Create_Coupons_Table.sql
+		015_Create_Orders_Table.sql = 015_Create_Orders_Table.sql
+		016_Create_UserCouponUsage_Table.sql = 016_Create_UserCouponUsage_Table.sql
+		017_Create_OrderItems_Table.sql = 017_Create_OrderItems_Table.sql
+		018_Create_OrderStatusHistory_Table.sql = 018_Create_OrderStatusHistory_Table.sql
+		019_Create_DocumentSerialPatterns_Table.sql = 019_Create_DocumentSerialPatterns_Table.sql
+		020_Create_Payments_Table.sql = 020_Create_Payments_Table.sql
+		021_Create_Invoices_Table.sql = 021_Create_Invoices_Table.sql
+		022_Create_Refunds_Table.sql = 022_Create_Refunds_Table.sql
+		023_Create_ProductReviews_Table.sql = 023_Create_ProductReviews_Table.sql
+		024_Create_ProductReviewImages_Table.sql = 024_Create_ProductReviewImages_Table.sql
+		025_Create_AdminActivityLogs_Table.sql = 025_Create_AdminActivityLogs_Table.sql
+		026_Create_Banners_Table.sql = 026_Create_Banners_Table.sql
+		027_Create_Settings_Table.sql = 027_Create_Settings_Table.sql
+		028_Create_StockTransactions_Table.sql = 028_Create_StockTransactions_Table.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "StoredProcedures", "StoredProcedures", "{6159FA36-E2E5-4FB9-B52B-882898FA25A6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Seed", "Seed", "{0BB38D9B-8FAF-4C2D-9597-ECC3D7955BF2}"
+	ProjectSection(SolutionItems) = preProject
+		001_Seed_Roles.sql = 001_Seed_Roles.sql
+		002_Seed_DocumentSerialPatterns.sql = 002_Seed_DocumentSerialPatterns.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Brand", "Brand", "{19B6C24C-32E5-43DA-9B3E-449DA8F01D09}"
+	ProjectSection(SolutionItems) = preProject
+		001_usp_Brand_Insert.sql = 001_usp_Brand_Insert.sql
+		002_usp_Brand_Update.sql = 002_usp_Brand_Update.sql
+		003_usp_Brand_Delete.sql = 003_usp_Brand_Delete.sql
+		004_usp_Brand_GetAll.sql = 004_usp_Brand_GetAll.sql
+		005_usp_Brand_GetById.sql = 005_usp_Brand_GetById.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Category", "Category", "{AA09EBA7-28EF-41B3-8DCC-16346FA81803}"
+	ProjectSection(SolutionItems) = preProject
+		001_usp_Category_Insert.sql = 001_usp_Category_Insert.sql
+		002_usp_Category_Update.sql = 002_usp_Category_Update.sql
+		003_usp_Category_Delete.sql = 003_usp_Category_Delete.sql
+		004_usp_Category_GetAll.sql = 004_usp_Category_GetAll.sql
+		005_usp_Category_GetById.sql = 005_usp_Category_GetById.sql
+		007_usp_Category_GetChildrenByParentId.sql = 007_usp_Category_GetChildrenByParentId.sql
+		007_usp_Category_GetParentList.sql = 007_usp_Category_GetParentList.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Product", "Product", "{9D8C0268-A995-4868-BB37-3D660EF0D69D}"
+	ProjectSection(SolutionItems) = preProject
+		001_usp_PIM_Product_Insert.sql = 001_usp_PIM_Product_Insert.sql
+		002_usp_PIM_Product_Update.sql = 002_usp_PIM_Product_Update.sql
+		003_usp_PIM_Product_Delete.sql = 003_usp_PIM_Product_Delete.sql
+		004_usp_PIM_Product_GetAll.sql = 004_usp_PIM_Product_GetAll.sql
+		005_usp_PIM_Product_GetById.sql = 005_usp_PIM_Product_GetById.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Role", "Role", "{4451B051-29F0-4A11-842E-F6CB870DF57E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "User", "User", "{28226048-CA04-4205-A1AD-8C7A064D6CDB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UserRole", "UserRole", "{178B0790-BB3C-459B-82D9-5256FE122D00}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UserAddress", "UserAddress", "{0A66E943-FD24-4009-9A7C-7358B2DE58AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProductImage", "ProductImage", "{5087A934-5BA7-40B6-BE45-668ECCD22E9F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProductVariant", "ProductVariant", "{DC3E966D-6C9D-4788-930C-0191921F5AFC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProductSpecification", "ProductSpecification", "{F63695C5-C451-4BBD-883A-4F3552223080}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Wishlist", "Wishlist", "{705D49B0-00A8-4471-8314-F0ECCA53C87A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cart", "Cart", "{A2B1D7DF-B938-4E19-9AB7-1C45D59E0C00}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CartItem", "CartItem", "{ECC2330B-CDFE-4CD4-9B12-CA19289EFFCE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Coupon", "Coupon", "{6DA758E0-3E79-4BB3-8F96-29666301458D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UserCouponUsage", "UserCouponUsage", "{C325713C-35D1-485E-AAFD-EE0A4EFE5D00}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order", "Order", "{30EDBB46-B9B2-4CE5-8FCB-813AD1CFA085}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "OrderItem", "OrderItem", "{88222786-517E-4E54-8599-6104781723F7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "OrderStatusHistory", "OrderStatusHistory", "{38D4358E-CD87-43C4-AB5F-CDF6BA51DE3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DocumentSerialPattern", "DocumentSerialPattern", "{A297BE34-3FCA-4ECC-B7B8-578AC83BAE66}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Payment", "Payment", "{9A14762B-D024-44E9-990D-122E51B66FB5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Invoice", "Invoice", "{37E618E4-C8E0-4F52-AAFA-4E0BE9D88FE2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Refund", "Refund", "{76FA1408-A936-4702-84FC-3FA6E8252CAD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProductReview", "ProductReview", "{1925E1E7-29A7-4DEA-9B24-AB172741C68A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProductReviewImage", "ProductReviewImage", "{AFAC17E9-2174-4C51-87E2-86265C4E2069}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AdminActivityLog", "AdminActivityLog", "{5BC4ACC7-0071-4B60-BBAB-3C9AA2618890}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Banner", "Banner", "{1F51A4F0-A3CE-4519-9910-15BFF8976933}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Setting", "Setting", "{5F86C8AE-3BA4-45A1-9DAF-4B7533526052}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BCFDE2C-E95E-4CEA-AA20-BB7BC09A690F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BCFDE2C-E95E-4CEA-AA20-BB7BC09A690F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BCFDE2C-E95E-4CEA-AA20-BB7BC09A690F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BCFDE2C-E95E-4CEA-AA20-BB7BC09A690F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B8CB3B1-4123-4C67-8822-D0333EAEF49D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B8CB3B1-4123-4C67-8822-D0333EAEF49D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B8CB3B1-4123-4C67-8822-D0333EAEF49D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B8CB3B1-4123-4C67-8822-D0333EAEF49D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AD55A40-1590-4622-8EE0-8A94ECE1D722}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AD55A40-1590-4622-8EE0-8A94ECE1D722}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AD55A40-1590-4622-8EE0-8A94ECE1D722}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AD55A40-1590-4622-8EE0-8A94ECE1D722}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05F26F61-D10C-431C-B5C2-ED7FF91D028B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05F26F61-D10C-431C-B5C2-ED7FF91D028B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05F26F61-D10C-431C-B5C2-ED7FF91D028B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05F26F61-D10C-431C-B5C2-ED7FF91D028B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9FA06B2-B0B6-4A1E-9D4F-C3806CFB265F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9FA06B2-B0B6-4A1E-9D4F-C3806CFB265F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9FA06B2-B0B6-4A1E-9D4F-C3806CFB265F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9FA06B2-B0B6-4A1E-9D4F-C3806CFB265F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1021E6F2-8B25-4A46-886D-450099FE48AA} = {AF0B1E91-31B7-4419-BFE5-7C5CCB143725}
+		{6159FA36-E2E5-4FB9-B52B-882898FA25A6} = {AF0B1E91-31B7-4419-BFE5-7C5CCB143725}
+		{0BB38D9B-8FAF-4C2D-9597-ECC3D7955BF2} = {AF0B1E91-31B7-4419-BFE5-7C5CCB143725}
+		{19B6C24C-32E5-43DA-9B3E-449DA8F01D09} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{AA09EBA7-28EF-41B3-8DCC-16346FA81803} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{9D8C0268-A995-4868-BB37-3D660EF0D69D} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{4451B051-29F0-4A11-842E-F6CB870DF57E} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{28226048-CA04-4205-A1AD-8C7A064D6CDB} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{178B0790-BB3C-459B-82D9-5256FE122D00} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{0A66E943-FD24-4009-9A7C-7358B2DE58AB} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{5087A934-5BA7-40B6-BE45-668ECCD22E9F} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{DC3E966D-6C9D-4788-930C-0191921F5AFC} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{F63695C5-C451-4BBD-883A-4F3552223080} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{705D49B0-00A8-4471-8314-F0ECCA53C87A} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{A2B1D7DF-B938-4E19-9AB7-1C45D59E0C00} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{ECC2330B-CDFE-4CD4-9B12-CA19289EFFCE} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{6DA758E0-3E79-4BB3-8F96-29666301458D} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{C325713C-35D1-485E-AAFD-EE0A4EFE5D00} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{30EDBB46-B9B2-4CE5-8FCB-813AD1CFA085} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{88222786-517E-4E54-8599-6104781723F7} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{38D4358E-CD87-43C4-AB5F-CDF6BA51DE3E} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{A297BE34-3FCA-4ECC-B7B8-578AC83BAE66} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{9A14762B-D024-44E9-990D-122E51B66FB5} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{37E618E4-C8E0-4F52-AAFA-4E0BE9D88FE2} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{76FA1408-A936-4702-84FC-3FA6E8252CAD} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{1925E1E7-29A7-4DEA-9B24-AB172741C68A} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{AFAC17E9-2174-4C51-87E2-86265C4E2069} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{5BC4ACC7-0071-4B60-BBAB-3C9AA2618890} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{1F51A4F0-A3CE-4519-9910-15BFF8976933} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+		{5F86C8AE-3BA4-45A1-9DAF-4B7533526052} = {6159FA36-E2E5-4FB9-B52B-882898FA25A6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3EF7AFE-5B48-4D89-B3CE-6315EC97733C}
+	EndGlobalSection
+EndGlobal

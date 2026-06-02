@@ -1,0 +1,22 @@
+USE FlipkartCloneDb;
+GO
+
+CREATE TABLE dbo.Users
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    FullName NVARCHAR(100) NOT NULL,
+    Email NVARCHAR(150) NOT NULL UNIQUE,
+    Mobile NVARCHAR(20) NULL,
+    PasswordHash NVARCHAR(500) NOT NULL,
+    ProfileImageUrl NVARCHAR(500) NULL,
+
+    IsEmailVerified BIT NOT NULL DEFAULT 0,
+    IsMobileVerified BIT NOT NULL DEFAULT 0,
+
+    IsActive BIT NOT NULL DEFAULT 1,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedAt DATETIME NULL
+);
+GO

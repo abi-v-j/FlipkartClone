@@ -1,0 +1,11 @@
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.DAL.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.DAL.pdb
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.Common.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.Models.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.Common.pdb
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\bin\Debug\FlipkartClone.Models.pdb
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\obj\Debug\FlipkartClone.DAL.csproj.AssemblyReference.cache
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\obj\Debug\FlipkartClone.DAL.csproj.CoreCompileInputs.cache
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\obj\Debug\FlipkartClone.DAL.csproj.CopyComplete
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\obj\Debug\FlipkartClone.DAL.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.DAL\obj\Debug\FlipkartClone.DAL.pdb

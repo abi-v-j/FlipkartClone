@@ -1,0 +1,20 @@
+USE FlipkartCloneDb;
+GO
+
+CREATE TABLE dbo.Banners
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+
+    Title NVARCHAR(150) NOT NULL,
+    ImageUrl NVARCHAR(500) NOT NULL,
+    RedirectUrl NVARCHAR(500) NULL,
+
+    DisplayOrder INT NOT NULL DEFAULT 0,
+
+    IsActive BIT NOT NULL DEFAULT 1,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedAt DATETIME NULL
+);
+GO

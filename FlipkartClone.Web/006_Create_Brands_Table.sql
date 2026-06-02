@@ -1,0 +1,16 @@
+USE FlipkartCloneDb;
+GO
+
+CREATE TABLE dbo.Brands
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    BrandName NVARCHAR(100) NOT NULL UNIQUE,
+    BrandLogoUrl NVARCHAR(500) NULL,
+
+    IsActive BIT NOT NULL DEFAULT 1,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedAt DATETIME NULL
+);
+GO

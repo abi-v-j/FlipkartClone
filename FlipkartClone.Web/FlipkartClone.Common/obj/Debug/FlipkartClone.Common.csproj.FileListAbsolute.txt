@@ -1,0 +1,6 @@
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\bin\Debug\FlipkartClone.Common.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\bin\Debug\FlipkartClone.Common.pdb
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\obj\Debug\FlipkartClone.Common.csproj.AssemblyReference.cache
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\obj\Debug\FlipkartClone.Common.csproj.CoreCompileInputs.cache
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\obj\Debug\FlipkartClone.Common.dll
+D:\FlipkartClone\FlipkartClone.Web\FlipkartClone.Common\obj\Debug\FlipkartClone.Common.pdb

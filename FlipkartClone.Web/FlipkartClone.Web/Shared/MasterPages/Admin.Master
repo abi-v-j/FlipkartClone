@@ -1,0 +1,171 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.Master.cs" Inherits="FlipkartClone.Web.Shared.MasterPages.Admin" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>
+        <asp:ContentPlaceHolder ID="PageTitle" runat="server">Admin</asp:ContentPlaceHolder>
+        - FlipkartClone Admin
+    </title>
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"></asp:ContentPlaceHolder>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f9;
+            color: #1f2937;
+        }
+
+        .admin-wrapper {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 260px;
+            background: #111827;
+            color: white;
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            padding: 20px 0;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: bold;
+            padding: 0 24px 24px 24px;
+            border-bottom: 1px solid #374151;
+        }
+
+        .brand span {
+            color: #facc15;
+        }
+
+        .menu {
+            margin-top: 20px;
+        }
+
+        .menu a {
+            display: block;
+            padding: 13px 24px;
+            color: #d1d5db;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .menu a:hover {
+            background: #1f2937;
+            color: white;
+        }
+
+        .main-area {
+            margin-left: 260px;
+            width: calc(100% - 260px);
+        }
+
+        .topbar {
+            height: 64px;
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 28px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .page-heading {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .admin-user {
+            font-size: 14px;
+            color: #4b5563;
+        }
+
+        .logout-link {
+            margin-left: 18px;
+            color: #dc2626;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 28px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            border: 1px solid #e5e7eb;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 220px;
+            }
+
+            .main-area {
+                margin-left: 220px;
+                width: calc(100% - 220px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <form id="form1" runat="server" enctype="multipart/form-data">
+        <div class="admin-wrapper">
+
+            <aside class="sidebar">
+                <div class="brand">
+                    Flipkart<span>Clone</span>
+                </div>
+
+                <nav class="menu">
+                    <a href='<%= ResolveUrl("~/Admin/Dashboard.aspx") %>'>Dashboard</a>
+                    <a href='<%= ResolveUrl("~/Admin/ManageCategory.aspx") %>'>Manage Category</a>
+                    <a href='<%= ResolveUrl("~/Admin/ManageBrand.aspx") %>'>Manage Brand</a>
+                    <a href='<%= ResolveUrl("~/Admin/ManageProduct.aspx") %>'>Manage Product</a>
+                    <a href='<%= ResolveUrl("~/Admin/ManageOrders.aspx") %>'>Manage Orders</a>
+                    <a href='<%= ResolveUrl("~/Admin/ManageUsers.aspx") %>'>Manage Users</a>
+                </nav>
+            </aside>
+
+            <main class="main-area">
+                <header class="topbar">
+                    <div class="page-heading">
+                        <asp:ContentPlaceHolder ID="PageHeader" runat="server">Dashboard</asp:ContentPlaceHolder>
+                    </div>
+
+                    <div class="admin-user">
+                        Admin
+                        <a class="logout-link" href='<%= ResolveUrl("~/Account/Logout.aspx") %>'>Logout</a>
+                    </div>
+                </header>
+
+                <section class="content">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+                </section>
+            </main>
+
+        </div>
+    </form>
+
+    <asp:ContentPlaceHolder ID="ScriptsContent" runat="server"></asp:ContentPlaceHolder>
+</body>
+</html>
